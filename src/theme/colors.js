@@ -1,0 +1,6 @@
+export default {
+  primary: "#007bff",
+  secondary: "#6c757d",
+  bg: "#f5f5f5",
+  text: "#333",
+};
